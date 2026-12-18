@@ -6,10 +6,11 @@ import { ChevronDown, ArrowUpRight, Menu, X, ArrowRight, Sparkles, PhoneCall } f
 import { agencyNavItems } from "@/data/navigation";
 import { siteConfig } from "@/data/siteConfig";
 
-export default function Navbar() {
+export default function Navbar({ theme = "light" }: { theme?: "light" | "dark" }) {
   const [activeDropdown, setActiveDropdown] = useState<string | null>(null);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
+  const isDarkHero = theme === "dark" && !scrolled;
 
   // Add scroll listener for subtle elevation change when scrolling out of hero
   useEffect(() => {
@@ -30,7 +31,9 @@ export default function Navbar() {
         <div
           className={`w-full rounded-full transition-all duration-500 flex items-center justify-between px-4 sm:px-6 py-2.5 sm:py-3 ${scrolled
               ? "bg-white/95 backdrop-blur-2xl border border-slate-200/90 shadow-[0_12px_32px_-8px_rgba(11,37,69,0.12),0_4px_12px_rgba(11,37,69,0.04)]"
-              : "bg-white/70 backdrop-blur-xl border border-[#3274b5]/20 shadow-[0_10px_32px_-8px_rgba(11,37,69,0.10),inset_0_1px_0_rgba(255,255,255,0.85)]"
+              : isDarkHero
+                ? "bg-[#041d19]/55 backdrop-blur-xl border border-[#d4aa4f]/25 shadow-[0_12px_40px_rgba(0,0,0,0.45),inset_0_1px_0_rgba(243,215,138,0.14)]"
+                : "bg-white/70 backdrop-blur-xl border border-[#3274b5]/20 shadow-[0_10px_32px_-8px_rgba(11,37,69,0.10),inset_0_1px_0_rgba(255,255,255,0.85)]"
             }`}
         >
           {/* 1. Brand Logo: Simply "inline." (Agency Minimalist Style) */}
@@ -39,9 +42,17 @@ export default function Navbar() {
             className="flex items-center group py-0.5 tracking-tight focus:outline-none"
             aria-label="inline home"
           >
-            <span className="text-2xl sm:text-3xl font-black tracking-tighter text-[#0b2545] group-hover:text-[var(--color-primary)] transition-colors select-none">
+            <span
+              className={`text-2xl sm:text-3xl font-black tracking-tighter transition-colors select-none ${isDarkHero
+                  ? "text-[#f8f5ec] group-hover:text-[#f3d78a]"
+                  : "text-[#0b2545] group-hover:text-[var(--color-primary)]"
+                }`}
+            >
               inline
-              <span className="text-[var(--color-primary,#3274b5)] inline-block transition-transform group-hover:scale-125">
+              <span
+                className={`inline-block transition-transform group-hover:scale-125 ${isDarkHero ? "text-[#e5bf62]" : "text-[var(--color-primary,#3274b5)]"
+                  }`}
+              >
                 .
               </span>
             </span>
@@ -68,17 +79,25 @@ export default function Navbar() {
                       onClick={() =>
                         setActiveDropdown(isDropdownOpen ? null : item.label)
                       }
-                      className={`inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-semibold tracking-wide transition-all ${isDropdownOpen
-                          ? "bg-[#3274b5]/10 text-[#0b2545]"
-                          : "text-slate-700 hover:text-[#0b2545] hover:bg-[#3274b5]/6"
+                      className={`inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-semibold tracking-wide transition-all ${isDarkHero
+                          ? isDropdownOpen
+                            ? "bg-[#f3d78a]/15 text-[#f7e2a8]"
+                            : "text-[#e4e1d6]/85 hover:text-[#f7e2a8] hover:bg-white/5"
+                          : isDropdownOpen
+                            ? "bg-[#3274b5]/10 text-[#0b2545]"
+                            : "text-slate-700 hover:text-[#0b2545] hover:bg-[#3274b5]/6"
                         }`}
                       aria-expanded={isDropdownOpen}
                     >
                       <span>{item.label}</span>
                       <ChevronDown
                         className={`w-3.5 h-3.5 transition-transform duration-200 ${isDropdownOpen
-                            ? "rotate-180 text-[var(--color-primary)]"
-                            : "text-slate-400"
+                            ? isDarkHero
+                              ? "rotate-180 text-[#e5bf62]"
+                              : "rotate-180 text-[var(--color-primary)]"
+                            : isDarkHero
+                              ? "text-[#e4e1d6]/55"
+                              : "text-slate-400"
                           }`}
                       />
                     </button>
@@ -158,7 +177,10 @@ export default function Navbar() {
                 <Link
                   key={item.label}
                   href={item.href}
-                  className="relative px-3.5 py-1.5 rounded-full text-xs font-semibold tracking-wide text-slate-700 hover:text-[#0b2545] hover:bg-[#3274b5]/6 transition-all flex items-center gap-1.5"
+                  className={`relative px-3.5 py-1.5 rounded-full text-xs font-semibold tracking-wide transition-all flex items-center gap-1.5 ${isDarkHero
+                      ? "text-[#e4e1d6]/85 hover:text-[#f7e2a8] hover:bg-white/5"
+                      : "text-slate-700 hover:text-[#0b2545] hover:bg-[#3274b5]/6"
+                    }`}
                 >
                   <span>{item.label}</span>
                   {item.badge && (
@@ -175,19 +197,32 @@ export default function Navbar() {
           <div className="hidden sm:flex items-center gap-3">
             <a
               href={`tel:${siteConfig.phone.replace(/\s+/g, "")}`}
-              className="hidden xl:flex items-center gap-1.5 text-xs font-semibold text-slate-700 hover:text-[#0b2545] px-3 py-1.5 rounded-full hover:bg-[#3274b5]/6 transition-colors"
+              className={`hidden xl:flex items-center gap-1.5 text-xs font-semibold px-3 py-1.5 rounded-full transition-colors ${isDarkHero
+                  ? "text-[#e4e1d6]/85 hover:text-[#f7e2a8] hover:bg-white/5"
+                  : "text-slate-700 hover:text-[#0b2545] hover:bg-[#3274b5]/6"
+                }`}
             >
-              <PhoneCall className="w-3.5 h-3.5 text-[var(--color-primary)]" />
+              <PhoneCall
+                className={`w-3.5 h-3.5 ${isDarkHero ? "text-[#e5bf62]" : "text-[var(--color-primary)]"}`}
+              />
               <span>{siteConfig.phone}</span>
             </a>
 
-            {/* High-Contrast Ceremonial Navy-Blue CTA Button */}
+            {/* High-Contrast Ceremonial CTA Button */}
             <a
               href="#enquire"
-              className="group inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-gradient-to-r from-[#0b2545] via-[#174378] to-[#0b2545] text-white text-xs font-bold tracking-wide shadow-[0_6px_20px_-4px_rgba(11,37,69,0.4)] hover:shadow-[0_10px_24px_-4px_rgba(50,116,181,0.5)] hover:brightness-110 transition-all active:scale-95"
+              className={`group inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-xs font-bold tracking-wide transition-all active:scale-95 ${isDarkHero
+                  ? "bg-gradient-to-r from-[#c89b3c] via-[#edd07c] to-[#c89b3c] text-[#041d19] shadow-[0_6px_24px_-4px_rgba(212,170,79,0.45)] hover:shadow-[0_10px_28px_-4px_rgba(243,215,138,0.6)] hover:brightness-105"
+                  : "bg-gradient-to-r from-[#0b2545] via-[#174378] to-[#0b2545] text-white shadow-[0_6px_20px_-4px_rgba(11,37,69,0.4)] hover:shadow-[0_10px_24px_-4px_rgba(50,116,181,0.5)] hover:brightness-110"
+                }`}
             >
               <span>Book Consultation</span>
-              <ArrowUpRight className="w-3.5 h-3.5 text-sky-200 group-hover:text-white group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all" />
+              <ArrowUpRight
+                className={`w-3.5 h-3.5 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all ${isDarkHero
+                    ? "text-[#041d19]/75 group-hover:text-[#041d19]"
+                    : "text-sky-200 group-hover:text-white"
+                  }`}
+              />
             </a>
           </div>
 
@@ -195,14 +230,20 @@ export default function Navbar() {
           <div className="flex lg:hidden items-center gap-2">
             <a
               href="#enquire"
-              className="px-3.5 py-1.5 rounded-full bg-gradient-to-r from-[#0b2545] to-[#174378] text-white text-[11px] font-bold sm:hidden"
+              className={`px-3.5 py-1.5 rounded-full text-[11px] font-bold sm:hidden ${isDarkHero
+                  ? "bg-gradient-to-r from-[#c89b3c] to-[#edd07c] text-[#041d19]"
+                  : "bg-gradient-to-r from-[#0b2545] to-[#174378] text-white"
+                }`}
             >
               Consult
             </a>
             <button
               type="button"
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-              className="p-2 rounded-full bg-[#3274b5]/10 text-[#0b2545] hover:bg-[#3274b5]/15 border border-[#3274b5]/20 transition-colors"
+              className={`p-2 rounded-full transition-colors ${isDarkHero
+                  ? "bg-white/10 text-[#f3d78a] hover:bg-white/15 border border-[#d4aa4f]/25"
+                  : "bg-[#3274b5]/10 text-[#0b2545] hover:bg-[#3274b5]/15 border border-[#3274b5]/20"
+                }`}
               aria-label={mobileMenuOpen ? "Close menu" : "Open menu"}
             >
               {mobileMenuOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
