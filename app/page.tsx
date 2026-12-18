@@ -4,7 +4,7 @@ import HeroSection from "@/components/hero/HeroSection";
 
 export default function Home() {
   return (
-    <div className="min-h-screen flex flex-col bg-[var(--color-bg-page)] text-[var(--color-text-primary)] relative selection:bg-blue-600 selection:text-white">
+    <div className="min-h-screen flex flex-col bg-[#f7fafe] text-[var(--color-text-primary)] relative selection:bg-[#3274b5]/20 selection:text-[#0b2545]">
       {/* Header Navigation Bar */}
       <Navbar />
 

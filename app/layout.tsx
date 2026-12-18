@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Geist, Geist_Mono, Playfair_Display, Cinzel, Noto_Serif_Malayalam } from "next/font/google";
 import "./globals.css";
 import { siteConfig } from "@/data/siteConfig";
 
@@ -15,8 +15,26 @@ const geistMono = Geist_Mono({
   display: "swap",
 });
 
+const playfair = Playfair_Display({
+  variable: "--font-playfair",
+  subsets: ["latin"],
+  display: "swap",
+});
+
+const cinzel = Cinzel({
+  variable: "--font-cinzel",
+  subsets: ["latin"],
+  display: "swap",
+});
+
+const notoSerifMalayalam = Noto_Serif_Malayalam({
+  variable: "--font-malayalam",
+  subsets: ["malayalam"],
+  display: "swap",
+});
+
 export const viewport: Viewport = {
-  themeColor: "#ffffff",
+  themeColor: "#f7fafe",
   width: "device-width",
   initialScale: 1,
   maximumScale: 5,
@@ -104,7 +122,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased scroll-smooth`}
+      className={`${geistSans.variable} ${geistMono.variable} ${playfair.variable} ${cinzel.variable} ${notoSerifMalayalam.variable} h-full antialiased scroll-smooth`}
     >
       <body className="min-h-full flex flex-col bg-[var(--color-bg-page)] text-[var(--color-text-primary)]">
         {children}
