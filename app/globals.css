@@ -55,14 +55,6 @@
   --color-status-green-glow: rgba(22, 163, 74, 0.25);
   --color-whatsapp: #25d366;            /* WhatsApp green */
   --color-whatsapp-hover: #20ba59;
-
-  /* --- 7. Velicham Ceremonial Stage Palette --- */
-  --color-emerald-deep: #021210;
-  --color-emerald-stage: #041d19;
-  --color-emerald-rich: #08382f;
-  --color-gold-bright: #f3d78a;
-  --color-gold-primary: #d4aa4f;
-  --color-gold-deep: #9c7426;
 }
 
 /* Connect CSS variables to Tailwind CSS v4 */
@@ -265,35 +257,6 @@ body {
   animation: stage-fade-up 0.9s cubic-bezier(0.16, 1, 0.3, 1) both;
 }
 
-.text-gold-metallic {
-  background: linear-gradient(
-    180deg,
-    #fff4d2 0%,
-    #f0cf7b 32%,
-    #c89b3c 68%,
-    #e9c770 100%
-  );
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
-}
-
-.text-gold-shimmer {
-  background: linear-gradient(
-    105deg,
-    #e3be68 0%,
-    #fff6d9 32%,
-    #c99c3d 52%,
-    #fae19c 78%,
-    #c99c3d 100%
-  );
-  background-size: 220% auto;
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
-  animation: gold-shimmer 11s ease-in-out infinite;
-}
-
 .text-royal-blue-shimmer {
   background: linear-gradient(
     105deg,
@@ -315,7 +278,6 @@ body {
   .animate-slow-spin-reverse,
   .animate-aura-pulse,
   .animate-stage-fade-up,
-  .text-gold-shimmer,
   .text-royal-blue-shimmer {
     animation: none;
   }

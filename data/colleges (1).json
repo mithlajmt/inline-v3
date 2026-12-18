@@ -1,0 +1,1043 @@
+[
+  {
+    "id": "ymbc",
+    "name": "YMBC",
+    "city": "KOCHI",
+    "courses": [
+      {
+        "stream": "Commerce",
+        "name": "BBA WITH AVIATION AND LOGISTICS"
+      },
+      {
+        "stream": "Commerce",
+        "name": "BCA WITH AI & ML / ROBOTICS"
+      },
+      {
+        "stream": "Humanities",
+        "name": "BCA AI & ML / ROBOTICS"
+      },
+      {
+        "stream": "Humanities",
+        "name": "BBA AVIATION & LOGISTICS"
+      },
+      {
+        "stream": "Commerce",
+        "name": "BCom"
+      }
+    ]
+  },
+  {
+    "id": "al-azahar-college",
+    "name": "AL AZAHAR COLLEGE",
+    "city": "THODUPUZHA - KERALA",
+    "courses": [
+      {
+        "stream": "Commerce",
+        "name": "BCA WITH AI & ML / ROBOTICS"
+      },
+      {
+        "stream": "Commerce",
+        "name": "BBA WITH AVIATION AND LOGISTICS"
+      },
+      {
+        "stream": "Humanities",
+        "name": "BCA AI & ML / ROBOTICS"
+      },
+      {
+        "stream": "Humanities",
+        "name": "BBA AVIATION & LOGISTICS"
+      }
+    ]
+  },
+  {
+    "id": "koshys-college",
+    "name": "KOSHYS COLLEGE",
+    "city": "BANGLORE",
+    "courses": [
+      {
+        "stream": "Commerce",
+        "name": "BCA WITH AI & ML / ROBOTICS"
+      },
+      {
+        "stream": "Commerce",
+        "name": "BBA WITH AVIATION AND LOGISTICS"
+      },
+      {
+        "stream": "Humanities",
+        "name": "BCA AI & ML / ROBOTICS"
+      },
+      {
+        "stream": "Humanities",
+        "name": "BBA AVIATION & LOGISTICS"
+      }
+    ]
+  },
+  {
+    "id": "vydehi-college",
+    "name": "VYDEHI COLLEGE",
+    "city": "BANGLORE",
+    "courses": [
+      {
+        "stream": "Science",
+        "name": "BSc Nursing"
+      },
+      {
+        "stream": "Science",
+        "name": "PARAMEDICAL COURSES"
+      }
+    ]
+  },
+  {
+    "id": "east-point",
+    "name": "EAST POINT",
+    "city": "BANGLORE",
+    "courses": [
+      {
+        "stream": "Science",
+        "name": "BSc Nursing"
+      },
+      {
+        "stream": "Science",
+        "name": "PARAMEDICAL COURSES"
+      },
+      {
+        "stream": "Science",
+        "name": "BPT"
+      }
+    ]
+  },
+  {
+    "id": "oxford-college",
+    "name": "OXFORD COLLEGE",
+    "city": "BANGLORE",
+    "courses": [
+      {
+        "stream": "Science",
+        "name": "PARAMEDICAL COURSES"
+      },
+      {
+        "stream": "Science",
+        "name": "BSc Nursing"
+      }
+    ]
+  },
+  {
+    "id": "carmal-college",
+    "name": "CARMAL COLLEGE",
+    "city": "BANGLORE",
+    "courses": [
+      {
+        "stream": "Science",
+        "name": "BSc Nursing"
+      },
+      {
+        "stream": "Commerce",
+        "name": "GNM"
+      },
+      {
+        "stream": "Humanities",
+        "name": "GNM"
+      }
+    ]
+  },
+  {
+    "id": "city-college",
+    "name": "CITY COLLEGE",
+    "city": "MANGLORE",
+    "courses": [
+      {
+        "stream": "Science",
+        "name": "BSc Nursing"
+      },
+      {
+        "stream": "Science",
+        "name": "PARAMEDICAL COURSES"
+      },
+      {
+        "stream": "Science",
+        "name": "BOT"
+      }
+    ]
+  },
+  {
+    "id": "heritage-college",
+    "name": "HERITAGE COLLEGE",
+    "city": "MYSORE",
+    "courses": [
+      {
+        "stream": "Science",
+        "name": "BSc Nursing"
+      },
+      {
+        "stream": "Science",
+        "name": "PARAMEDICAL COURSES"
+      },
+      {
+        "stream": "Science",
+        "name": "BOT"
+      },
+      {
+        "stream": "Science",
+        "name": "BPT"
+      }
+    ]
+  },
+  {
+    "id": "charkos-college",
+    "name": "CHARKOS COLLEGE",
+    "city": "MYSORE",
+    "courses": [
+      {
+        "stream": "Science",
+        "name": "PARAMEDICAL COURSES"
+      },
+      {
+        "stream": "Science",
+        "name": "BSc Nursing"
+      }
+    ]
+  },
+  {
+    "id": "vikram-college",
+    "name": "VIKRAM COLLEGE",
+    "city": "MYSORE",
+    "courses": [
+      {
+        "stream": "Science",
+        "name": "PARAMEDICAL COURSES"
+      },
+      {
+        "stream": "Science",
+        "name": "BSc Nursing"
+      },
+      {
+        "stream": "Science",
+        "name": "BPT"
+      }
+    ]
+  },
+  {
+    "id": "maurya-college",
+    "name": "MAURYA COLLEGE",
+    "city": "MYSORE",
+    "courses": [
+      {
+        "stream": "Science",
+        "name": "BSc Nursing"
+      },
+      {
+        "stream": "Science",
+        "name": "BPT"
+      },
+      {
+        "stream": "Science",
+        "name": "BOT"
+      },
+      {
+        "stream": "Science",
+        "name": "PARAMEDICAL COURSES"
+      }
+    ]
+  },
+  {
+    "id": "sree-devi-college",
+    "name": "SREE DEVI COLLEGE",
+    "city": "MANGLORE",
+    "courses": [
+      {
+        "stream": "Science",
+        "name": "BSc Nursing"
+      },
+      {
+        "stream": "Science",
+        "name": "PARAMEDICAL COURSES"
+      }
+    ]
+  },
+  {
+    "id": "unity-college",
+    "name": "UNITY COLLEGE",
+    "city": "MANGLORE",
+    "courses": [
+      {
+        "stream": "Science",
+        "name": "BSc Nursing"
+      },
+      {
+        "stream": "Science",
+        "name": "PARAMEDICAL COURSES"
+      }
+    ]
+  },
+  {
+    "id": "indiana-college",
+    "name": "INDIANA COLLEGE",
+    "city": "MANGLORE",
+    "courses": [
+      {
+        "stream": "Science",
+        "name": "PARAMEDICAL COURSES"
+      },
+      {
+        "stream": "Science",
+        "name": "BOT"
+      },
+      {
+        "stream": "Science",
+        "name": "BSc Nursing"
+      },
+      {
+        "stream": "Science",
+        "name": "BPT"
+      }
+    ]
+  },
+  {
+    "id": "gopal-gowda",
+    "name": "GOPAL GOWDA",
+    "city": "MYSORE",
+    "courses": [
+      {
+        "stream": "Science",
+        "name": "BPT"
+      },
+      {
+        "stream": "Science",
+        "name": "PARAMEDICAL COURSES"
+      },
+      {
+        "stream": "Science",
+        "name": "BSc Nursing"
+      },
+      {
+        "stream": "Commerce",
+        "name": "GNM"
+      },
+      {
+        "stream": "Humanities",
+        "name": "GNM"
+      }
+    ]
+  },
+  {
+    "id": "sambhram-college",
+    "name": "SAMBHRAM COLLEGE",
+    "city": "BANGLORE",
+    "courses": [
+      {
+        "stream": "Commerce",
+        "name": "BCom"
+      },
+      {
+        "stream": "Commerce",
+        "name": "BCA WITH AI & ML / ROBOTICS"
+      },
+      {
+        "stream": "Commerce",
+        "name": "BBA WITH AVIATION AND LOGISTICS"
+      },
+      {
+        "stream": "Commerce",
+        "name": "BBA"
+      },
+      {
+        "stream": "Humanities",
+        "name": "BBA AVIATION & LOGISTICS"
+      },
+      {
+        "stream": "Humanities",
+        "name": "BCA AI & ML / ROBOTICS"
+      }
+    ]
+  },
+  {
+    "id": "presidancy-college",
+    "name": "PRESIDANCY COLLEGE",
+    "city": "BANGLORE",
+    "courses": [
+      {
+        "stream": "Commerce",
+        "name": "BBA WITH AVIATION AND LOGISTICS"
+      },
+      {
+        "stream": "Commerce",
+        "name": "BCA WITH AI & ML / ROBOTICS"
+      },
+      {
+        "stream": "Humanities",
+        "name": "BCA AI & ML / ROBOTICS"
+      },
+      {
+        "stream": "Humanities",
+        "name": "BBA AVIATION & LOGISTICS"
+      },
+      {
+        "stream": "Commerce",
+        "name": "BCom"
+      },
+      {
+        "stream": "Commerce",
+        "name": "BBA"
+      }
+    ]
+  },
+  {
+    "id": "rr-institute",
+    "name": "RR INSTITUTE",
+    "city": "BANGLORE",
+    "courses": [
+      {
+        "stream": "Commerce",
+        "name": "BBA WITH AVIATION AND LOGISTICS"
+      },
+      {
+        "stream": "Commerce",
+        "name": "BCA WITH AI & ML / ROBOTICS"
+      },
+      {
+        "stream": "Humanities",
+        "name": "BCA AI & ML / ROBOTICS"
+      },
+      {
+        "stream": "Humanities",
+        "name": "BBA AVIATION & LOGISTICS"
+      },
+      {
+        "stream": "Commerce",
+        "name": "BCom"
+      },
+      {
+        "stream": "Commerce",
+        "name": "BBA"
+      }
+    ]
+  },
+  {
+    "id": "hkbk",
+    "name": "HKBK",
+    "city": "BANGLORE",
+    "courses": [
+      {
+        "stream": "Commerce",
+        "name": "BBA WITH AVIATION AND LOGISTICS"
+      },
+      {
+        "stream": "Commerce",
+        "name": "BCA WITH AI & ML / ROBOTICS"
+      },
+      {
+        "stream": "Commerce",
+        "name": "BCom"
+      },
+      {
+        "stream": "Humanities",
+        "name": "BBA AVIATION & LOGISTICS"
+      },
+      {
+        "stream": "Humanities",
+        "name": "BCA AI & ML / ROBOTICS"
+      }
+    ]
+  },
+  {
+    "id": "izee-college",
+    "name": "IZEE COLLEGE",
+    "city": "BANGLORE",
+    "courses": [
+      {
+        "stream": "Commerce",
+        "name": "BBA WITH AVIATION AND LOGISTICS"
+      },
+      {
+        "stream": "Commerce",
+        "name": "BCA WITH AI & ML / ROBOTICS"
+      },
+      {
+        "stream": "Humanities",
+        "name": "BCA AI & ML / ROBOTICS"
+      },
+      {
+        "stream": "Humanities",
+        "name": "BBA AVIATION & LOGISTICS"
+      }
+    ]
+  },
+  {
+    "id": "s-vyasa",
+    "name": "S VYASA",
+    "city": "BANGLORE",
+    "courses": [
+      {
+        "stream": "Commerce",
+        "name": "BCA WITH AI & ML / ROBOTICS"
+      },
+      {
+        "stream": "Commerce",
+        "name": "BBA WITH AVIATION AND LOGISTICS"
+      },
+      {
+        "stream": "Humanities",
+        "name": "BBA AVIATION & LOGISTICS"
+      },
+      {
+        "stream": "Humanities",
+        "name": "BCA AI & ML / ROBOTICS"
+      },
+      {
+        "stream": "Commerce",
+        "name": "BCom"
+      }
+    ]
+  },
+  {
+    "id": "kmct-college",
+    "name": "KMCT COLLEGE",
+    "city": "KOZHIKODE",
+    "courses": [
+      {
+        "stream": "Science",
+        "name": "BSc Nursing"
+      },
+      {
+        "stream": "Science",
+        "name": "BPT"
+      },
+      {
+        "stream": "Science",
+        "name": "PARAMEDICAL COURSES"
+      },
+      {
+        "stream": "Commerce",
+        "name": "BBA WITH AVIATION AND LOGISTICS"
+      },
+      {
+        "stream": "Commerce",
+        "name": "BCA WITH AI & ML / ROBOTICS"
+      },
+      {
+        "stream": "Humanities",
+        "name": "BCA AI & ML / ROBOTICS"
+      },
+      {
+        "stream": "Humanities",
+        "name": "BBA AVIATION & LOGISTICS"
+      },
+      {
+        "stream": "Humanities",
+        "name": "GNM"
+      },
+      {
+        "stream": "Commerce",
+        "name": "GNM"
+      }
+    ]
+  },
+  {
+    "id": "jai-bharath",
+    "name": "JAI BHARATH",
+    "city": "KOCHI",
+    "courses": [
+      {
+        "stream": "Commerce",
+        "name": "BBA WITH AVIATION AND LOGISTICS"
+      },
+      {
+        "stream": "Commerce",
+        "name": "BCA WITH AI & ML / ROBOTICS"
+      },
+      {
+        "stream": "Humanities",
+        "name": "BCA AI & ML / ROBOTICS"
+      },
+      {
+        "stream": "Humanities",
+        "name": "BBA AVIATION & LOGISTICS"
+      }
+    ]
+  },
+  {
+    "id": "cuavery-college",
+    "name": "CUAVERY COLLEGE",
+    "city": "MYSORE",
+    "courses": [
+      {
+        "stream": "Science",
+        "name": "PARAMEDICAL COURSES"
+      },
+      {
+        "stream": "Science",
+        "name": "BSc Nursing"
+      },
+      {
+        "stream": "Science",
+        "name": "BPT"
+      },
+      {
+        "stream": "Commerce",
+        "name": "GNM"
+      },
+      {
+        "stream": "Humanities",
+        "name": "GNM"
+      },
+      {
+        "stream": "Science",
+        "name": "BOT"
+      }
+    ]
+  },
+  {
+    "id": "krupanidhi-college",
+    "name": "KRUPANIDHI COLLEGE",
+    "city": "BANGLORE",
+    "courses": [
+      {
+        "stream": "Science",
+        "name": "BSc Nursing"
+      },
+      {
+        "stream": "Commerce",
+        "name": "BCA WITH AI & ML / ROBOTICS"
+      },
+      {
+        "stream": "Commerce",
+        "name": "BBA WITH AVIATION AND LOGISTICS"
+      },
+      {
+        "stream": "Humanities",
+        "name": "BCA AI & ML / ROBOTICS"
+      },
+      {
+        "stream": "Humanities",
+        "name": "BBA AVIATION & LOGISTICS"
+      },
+      {
+        "stream": "Commerce",
+        "name": "BCom"
+      },
+      {
+        "stream": "Commerce",
+        "name": "BCA"
+      },
+      {
+        "stream": "Commerce",
+        "name": "BBA"
+      }
+    ]
+  },
+  {
+    "id": "acharaya-college",
+    "name": "ACHARAYA COLLEGE",
+    "city": "BANGLORE",
+    "courses": [
+      {
+        "stream": "Commerce",
+        "name": "BBA WITH AVIATION AND LOGISTICS"
+      },
+      {
+        "stream": "Commerce",
+        "name": "BCA WITH AI & ML / ROBOTICS"
+      },
+      {
+        "stream": "Commerce",
+        "name": "BHM"
+      },
+      {
+        "stream": "Commerce",
+        "name": "BCom"
+      },
+      {
+        "stream": "Humanities",
+        "name": "BCA AI & ML / ROBOTICS"
+      },
+      {
+        "stream": "Humanities",
+        "name": "BBA AVIATION & LOGISTICS"
+      }
+    ]
+  },
+  {
+    "id": "adichundanagiri-college",
+    "name": "ADICHUNDANAGIRI COLLEGE",
+    "city": "KARNATAKA",
+    "courses": [
+      {
+        "stream": "Science",
+        "name": "BSc Nursing"
+      },
+      {
+        "stream": "Science",
+        "name": "PARAMEDICAL COURSES"
+      },
+      {
+        "stream": "Science",
+        "name": "BPT"
+      }
+    ]
+  },
+  {
+    "id": "sri-shankara",
+    "name": "SRI SHANKARA",
+    "city": "BANGLORE",
+    "courses": [
+      {
+        "stream": "Science",
+        "name": "BSc Nursing"
+      },
+      {
+        "stream": "Science",
+        "name": "PARAMEDICAL COURSES"
+      }
+    ]
+  },
+  {
+    "id": "pes-university",
+    "name": "PES UNIVERSITY",
+    "city": "BANGLORE",
+    "courses": [
+      {
+        "stream": "Science",
+        "name": "BSc Nursing"
+      },
+      {
+        "stream": "Science",
+        "name": "PARAMEDICAL COURSES"
+      }
+    ]
+  },
+  {
+    "id": "bgs-mch",
+    "name": "BGS MCH",
+    "city": "BANGLORE",
+    "courses": [
+      {
+        "stream": "Science",
+        "name": "PARAMEDICAL COURSES"
+      },
+      {
+        "stream": "Science",
+        "name": "BSc Nursing"
+      },
+      {
+        "stream": "Science",
+        "name": "BPT"
+      }
+    ]
+  },
+  {
+    "id": "ms-ramaiah",
+    "name": "MS RAMAIAH",
+    "city": "BANGLORE",
+    "courses": [
+      {
+        "stream": "Science",
+        "name": "PARAMEDICAL COURSES"
+      },
+      {
+        "stream": "Science",
+        "name": "BSc Nursing"
+      }
+    ]
+  },
+  {
+    "id": "bgs-global",
+    "name": "BGS GLOBAL",
+    "city": "BANGLORE",
+    "courses": [
+      {
+        "stream": "Science",
+        "name": "BSc Nursing"
+      },
+      {
+        "stream": "Science",
+        "name": "BPT"
+      },
+      {
+        "stream": "Science",
+        "name": "PARAMEDICAL COURSES"
+      }
+    ]
+  },
+  {
+    "id": "kanachur-college",
+    "name": "KANACHUR COLLEGE",
+    "city": "MANGLORE",
+    "courses": [
+      {
+        "stream": "Science",
+        "name": "BSc Nursing"
+      },
+      {
+        "stream": "Science",
+        "name": "BPT"
+      },
+      {
+        "stream": "Science",
+        "name": "PARAMEDICAL COURSES"
+      },
+      {
+        "stream": "Science",
+        "name": "BOT"
+      }
+    ]
+  },
+  {
+    "id": "chettinad-university",
+    "name": "CHETTINAD UNIVERSITY",
+    "city": "KARNATAKA&TAMILNADU",
+    "courses": [
+      {
+        "stream": "Science",
+        "name": "BSc Nursing"
+      },
+      {
+        "stream": "Science",
+        "name": "BOT"
+      },
+      {
+        "stream": "Science",
+        "name": "PARAMEDICAL COURSES"
+      },
+      {
+        "stream": "Science",
+        "name": "BPT"
+      }
+    ]
+  },
+  {
+    "id": "fame-farookh-academy-of-medical-education",
+    "name": "FAME- FAROOKH ACADEMY OF MEDICAL EDUCATION",
+    "city": "MYSORE",
+    "courses": [
+      {
+        "stream": "Science",
+        "name": "BSc Nursing"
+      }
+    ]
+  },
+  {
+    "id": "chamundeshwari-medical-college",
+    "name": "CHAMUNDESHWARI MEDICAL COLLEGE",
+    "city": "MYSORE",
+    "courses": [
+      {
+        "stream": "Science",
+        "name": "BPT"
+      },
+      {
+        "stream": "Science",
+        "name": "BSc Nursing"
+      },
+      {
+        "stream": "Science",
+        "name": "PARAMEDICAL COURSES"
+      }
+    ]
+  },
+  {
+    "id": "sapthagiri-college",
+    "name": "SAPTHAGIRI COLLEGE",
+    "city": "BANGLORE",
+    "courses": [
+      {
+        "stream": "Science",
+        "name": "BPT"
+      },
+      {
+        "stream": "Science",
+        "name": "BSc Nursing"
+      },
+      {
+        "stream": "Science",
+        "name": "PARAMEDICAL COURSES"
+      },
+      {
+        "stream": "Humanities",
+        "name": "BBA AVIATION & LOGISTICS"
+      },
+      {
+        "stream": "Humanities",
+        "name": "BCA AI & ML / ROBOTICS"
+      },
+      {
+        "stream": "Commerce",
+        "name": "BCA WITH AI & ML / ROBOTICS"
+      },
+      {
+        "stream": "Commerce",
+        "name": "BBA WITH AVIATION AND LOGISTICS"
+      }
+    ]
+  },
+  {
+    "id": "rajarajeshwari-medical-college",
+    "name": "RAJARAJESHWARI MEDICAL COLLEGE",
+    "city": "BANGLORE",
+    "courses": [
+      {
+        "stream": "Science",
+        "name": "BPT"
+      },
+      {
+        "stream": "Science",
+        "name": "BSc Nursing"
+      },
+      {
+        "stream": "Science",
+        "name": "PARAMEDICAL COURSES"
+      }
+    ]
+  },
+  {
+    "id": "aj-medical-college",
+    "name": "AJ MEDICAL COLLEGE",
+    "city": "MANGLORE",
+    "courses": [
+      {
+        "stream": "Science",
+        "name": "BPT"
+      },
+      {
+        "stream": "Science",
+        "name": "PARAMEDICAL COURSES"
+      },
+      {
+        "stream": "Science",
+        "name": "BOT"
+      },
+      {
+        "stream": "Science",
+        "name": "BSc Nursing"
+      }
+    ]
+  },
+  {
+    "id": "sreenivas-university",
+    "name": "SREENIVAS UNIVERSITY",
+    "city": "MANGLORE",
+    "courses": [
+      {
+        "stream": "Science",
+        "name": "BSc Nursing"
+      },
+      {
+        "stream": "Science",
+        "name": "PARAMEDICAL COURSES"
+      },
+      {
+        "stream": "Science",
+        "name": "BPT"
+      },
+      {
+        "stream": "Commerce",
+        "name": "BCA WITH AI & ML / ROBOTICS"
+      },
+      {
+        "stream": "Commerce",
+        "name": "BBA WITH AVIATION AND LOGISTICS"
+      },
+      {
+        "stream": "Commerce",
+        "name": "BHM"
+      },
+      {
+        "stream": "Commerce",
+        "name": "BCom"
+      },
+      {
+        "stream": "Humanities",
+        "name": "BBA AVIATION & LOGISTICS"
+      },
+      {
+        "stream": "Humanities",
+        "name": "BCA AI & ML / ROBOTICS"
+      },
+      {
+        "stream": "Humanities",
+        "name": "GNM"
+      },
+      {
+        "stream": "Commerce",
+        "name": "GNM"
+      },
+      {
+        "stream": "Science",
+        "name": "BOT"
+      }
+    ]
+  },
+  {
+    "id": "jss-medical-college",
+    "name": "JSS MEDICAL COLLEGE",
+    "city": "MYSORE",
+    "courses": [
+      {
+        "stream": "Science",
+        "name": "BSc Nursing"
+      },
+      {
+        "stream": "Science",
+        "name": "BPT"
+      },
+      {
+        "stream": "Science",
+        "name": "PARAMEDICAL COURSES"
+      },
+      {
+        "stream": "Science",
+        "name": "BOT"
+      },
+      {
+        "stream": "Commerce",
+        "name": "GNM"
+      },
+      {
+        "stream": "Humanities",
+        "name": "GNM"
+      }
+    ]
+  },
+  {
+    "id": "yenepoya-university",
+    "name": "YENEPOYA UNIVERSITY",
+    "city": "MANGALORE",
+    "courses": [
+      {
+        "stream": "Science",
+        "name": "BSc Nursing"
+      },
+      {
+        "stream": "Science",
+        "name": "PARAMEDICAL COURSES"
+      },
+      {
+        "stream": "Science",
+        "name": "BPT"
+      },
+      {
+        "stream": "Commerce",
+        "name": "BBA WITH AVIATION AND LOGISTICS"
+      },
+      {
+        "stream": "Commerce",
+        "name": "BCA WITH AI & ML / ROBOTICS"
+      },
+      {
+        "stream": "Science",
+        "name": "BOT"
+      },
+      {
+        "stream": "Commerce",
+        "name": "GNM"
+      },
+      {
+        "stream": "Humanities",
+        "name": "BBA AVIATION & LOGISTICS"
+      },
+      {
+        "stream": "Humanities",
+        "name": "BCA AI & ML / ROBOTICS"
+      }
+    ]
+  }
+]
