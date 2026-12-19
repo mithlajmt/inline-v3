@@ -1,7 +1,9 @@
 "use client";
 
-import React from "react";
+import React, { useState } from "react";
 import Image from "next/image";
+import { ArrowUpRight, CalendarCheck } from "lucide-react";
+import ConsultationModal from "@/components/consultation/ConsultationModal";
 
 const LIGHT_MOTES = [
   { left: "14%", top: "48%", size: 2.5, delay: "0s", duration: "7.5s" },
@@ -15,6 +17,8 @@ const LIGHT_MOTES = [
 ];
 
 export default function HeroSection() {
+  const [isModalOpen, setIsModalOpen] = useState(false);
+
   return (
     <section className="relative w-full min-h-screen overflow-hidden flex flex-col justify-center bg-[#f4f8fd] pt-24 pb-20 sm:pb-24">
       {/* 1. Photorealistic Light White-Marble & Royal-Blue Ceremonial Stage */}
@@ -224,12 +228,33 @@ export default function HeroSection() {
           </span>
           <div className="h-[1px] w-10 sm:w-20 md:w-28 bg-gradient-to-l from-transparent to-[#3274b5]/60" />
         </div>
+
+        {/* Primary CTA: Book Free Consultation */}
+        <div
+          className="animate-stage-fade-up mt-7 sm:mt-8"
+          style={{ animationDelay: "0.56s" }}
+        >
+          <button
+            type="button"
+            onClick={() => setIsModalOpen(true)}
+            className="group inline-flex items-center gap-2.5 px-6 sm:px-7 py-3.5 rounded-full bg-gradient-to-r from-[#0b2545] via-[#174378] to-[#1e4e8c] hover:from-[#174378] hover:to-[#3274b5] text-white text-xs sm:text-sm font-semibold tracking-wider uppercase shadow-[0_14px_30px_-8px_rgba(11,37,69,0.45)] hover:shadow-[0_18px_36px_-8px_rgba(50,116,181,0.5)] border border-white/15 transition-all duration-200 cursor-pointer active:scale-[0.98]"
+          >
+            <CalendarCheck className="w-4 h-4 text-sky-200" strokeWidth={2} />
+            <span>Book Free Consultation</span>
+            <ArrowUpRight className="w-4 h-4 text-sky-200 group-hover:text-white group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
+          </button>
+        </div>
       </div>
 
       {/* 7. Bottom Edge Subtle Sapphire Hairline Accent */}
       <div
         aria-hidden="true"
         className="pointer-events-none absolute inset-x-0 bottom-0 z-20 h-[2px] bg-gradient-to-r from-transparent via-[#3274b5]/45 to-transparent"
+      />
+
+      <ConsultationModal
+        isOpen={isModalOpen}
+        onClose={() => setIsModalOpen(false)}
       />
     </section>
   );
